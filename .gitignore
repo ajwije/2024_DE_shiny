@@ -1,0 +1,17 @@
+.DS_Store
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj.user*
+
+# Shiny
+rsconnect/
+
+# R package build / misc
+.Rcheck/
+
+# OS / editor
+*.swp
+*.swo
+*~
